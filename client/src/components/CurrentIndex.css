@@ -1,0 +1,99 @@
+.current-index {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border-radius: 12px;
+  border: 2px solid rgba(102, 126, 234, 0.1);
+}
+
+.index-display {
+  flex-shrink: 0;
+}
+
+.index-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+.index-value {
+  font-size: 52px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1;
+}
+
+.index-unit {
+  font-size: 16px;
+  color: #999;
+  margin-top: 5px;
+}
+
+.index-info {
+  flex: 1;
+}
+
+.index-info h3 {
+  font-size: 18px;
+  color: #667eea;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-label {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.index-description {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.timestamp {
+  color: #999;
+  font-size: 12px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .current-index {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .index-circle {
+    width: 120px;
+    height: 120px;
+    border-width: 4px;
+  }
+
+  .index-value {
+    font-size: 40px;
+  }
+
+  .status-label {
+    font-size: 16px;
+  }
+
+  .index-info h3 {
+    font-size: 14px;
+  }
+}

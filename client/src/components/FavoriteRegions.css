@@ -1,0 +1,131 @@
+.favorite-regions {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  margin-bottom: 20px;
+}
+
+.favorites-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.favorites-header h3 {
+  font-size: 18px;
+  color: #333;
+  margin: 0;
+  font-weight: 600;
+}
+
+.favorites-count {
+  background: #ffc107;
+  color: #333;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.favorite-card {
+  position: relative;
+  background: linear-gradient(135deg, #f5f7ff 0%, #f0f0ff 100%);
+  border: 2px solid #e0e0f0;
+  border-radius: 8px;
+  padding: 12px;
+  transition: all 0.3s;
+}
+
+.favorite-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.favorite-card.selected {
+  border-color: #667eea;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.favorite-select-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 0;
+  text-align: left;
+}
+
+.favorite-card.selected .favorite-select-btn {
+  color: white;
+}
+
+.favorite-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.favorite-card.selected .favorite-name {
+  color: white;
+}
+
+.favorite-country {
+  font-size: 12px;
+  color: #999;
+}
+
+.favorite-card.selected .favorite-country {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.favorite-remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.favorite-remove-btn:hover {
+  background: rgba(255, 107, 107, 0.4);
+}
+
+@media (max-width: 768px) {
+  .favorites-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .favorite-card {
+    padding: 10px;
+  }
+
+  .favorite-name {
+    font-size: 13px;
+  }
+
+  .favorite-country {
+    font-size: 11px;
+  }
+}
